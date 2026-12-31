@@ -1,3 +1,8 @@
+# PSP Port status
+
+## 2026-12-30
+Opus 5.6 is struggling with this port. I thought a PSP-2000+ was more powerful than a GameCube because a dual core 333Mhz cpu should be faster than a 486Mhz one. Smaller cpu caches, a weaker GPU, and other architecture differences are killing performance. It's racing at about 30 FPS right now after about a week of effort. The racing physics is costing the most time, and isn't something I want to compromise on because the fun of this game comes mostly from its physics. I'll push the changes once it's running at 60 FPS, whatever that costs. In case I abandon this beforehand and you want to do your own port, make sure to tell the bot that it can unlock 4MB of VRAM and to optimize physics in assembly using the VFPU. That helped a lot after when it was stumped on what to try next.
+
 # F-Zero GX
 
 [![Build Status]][actions] [![Code Progress]][progress] [![Fuzzy Match]][progress] [![DOL Progress]][progress] [![RELs Progress]][progress] [![Data Progress]][progress] [![Discord Badge]][discord]
